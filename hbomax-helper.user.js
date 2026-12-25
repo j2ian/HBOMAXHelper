@@ -172,6 +172,10 @@
       color: #a9dc76;
       font-weight: 600;
     }
+    .hbo-cfg-row select {
+      min-width: 0; /* 允許縮得比最長的語言名稱窄，避免撐出面板 */
+      text-overflow: ellipsis;
+    }
     .hbo-cfg-row select option {
       background: #222;
       color: #fff;
