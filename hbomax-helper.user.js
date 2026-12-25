@@ -14,6 +14,7 @@
 // @connect      akm.asia.prd.media.max.com
 // @connect      max.com
 // @run-at       document-start
+// @license MIT
 // ==/UserScript==
 
 (function () {
