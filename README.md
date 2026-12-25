@@ -72,6 +72,11 @@ Object.keys(localStorage)
 
 ## 更新紀錄
 
+### 1.5.1
+
+- 修正語言名稱過長時，下拉選單超出設定面板的問題。
+- 修正在 Console 執行 `hboResetSettings()` 無法清除設定的問題。
+
 ### 1.5.0
 
 - 修正 HBO Max 更改字幕網址後，語言選單無法載入的問題。

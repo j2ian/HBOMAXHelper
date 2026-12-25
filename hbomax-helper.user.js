@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         HBO MAX Helper
 // @namespace    http://tampermonkey.net/
-// @version      1.5.0
+// @version      1.5.1
 // @description  螢幕不變暗 + 音量增益 + 下一集 + 雙語字幕 + 設定面板
 // @author       im102
 // @match        *://*.max.com/*
