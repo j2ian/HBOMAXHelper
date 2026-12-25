@@ -8,6 +8,7 @@
 // @match        *://*.hbomax.com/*
 // @match        https://play.hbomax.com/*
 // @grant        GM_xmlhttpRequest
+// @grant        unsafeWindow
 // @connect      cf.asia.prd.media.max.com
 // @connect      gcp.asia.prd.media.max.com
 // @connect      akm.asia.prd.media.max.com
@@ -73,8 +74,11 @@
   }
 
   // 暴露給 Console 使用：輸入 window.hboResetSettings() 清除所有設定
-  window.hboResetSettings = () => {
-    Object.keys(DEFAULTS).forEach((k) => GM_deleteValue(k));
+  // 腳本在油猴沙箱內執行，要掛在 unsafeWindow 上 Console 才叫得到
+  unsafeWindow.hboResetSettings = () => {
+    Object.keys(DEFAULTS).forEach((k) =>
+      localStorage.removeItem("hbo_helper_" + k),
+    );
     console.log("[HBO Helper] 設定已清除，請重新整頁");
   };
 
